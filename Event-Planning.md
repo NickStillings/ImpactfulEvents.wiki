@@ -1,4 +1,4 @@
-[Event Resources](https://github.com/NickStillings/ImpactfulEvents) | [Event Planning](https://github.com/NickStillings/ImpactfulEvents/wiki/Event-Planning) | [Engagement](https://github.com/NickStillings/ImpactfulEvents/wiki/Speaker-Readiness) | [Speaker Readiness](https://github.com/NickStillings/ImpactfulEvents/wiki/Speaker-Readiness) | [Town Halls](https://github.com/NickStillings/digitalevents/wiki/Town-Halls) | [Webinars in Teams](https://github.com/NickStillings/digitalevents/wiki/Webinars-in-Teams) | [M365 Live Events](https://github.com/NickStillings/digitalevents/wiki/M365-Live-Events) | [SharePoint Spaces](https://github.com/NickStillings/ImpactfulEvents/wiki/SharePoint-Spaces)
+[Event Resources](https://github.com/NickStillings/ImpactfulEvents) | [Event Planning](https://github.com/NickStillings/ImpactfulEvents/wiki/Event-Planning) | [Attendee Engagement](https://github.com/NickStillings/ImpactfulEvents/wiki/Engagement) | [Speaker Readiness](https://github.com/NickStillings/ImpactfulEvents/wiki/Speaker-Readiness) | [Town Halls](https://github.com/NickStillings/ImpactfulEvents/wiki/Town-Halls) | [Webinars in Teams](https://github.com/NickStillings/ImpactfulEvents/wiki/Webinars-in-Teams) | [M365 Live Events](https://github.com/NickStillings/ImpactfulEvents/wiki/M365-Live-Events) | [SharePoint Spaces](https://github.com/NickStillings/ImpactfulEvents/wiki/SharePoint-Spaces)
 ---|---|---|---|---|---|---|---
 
 
@@ -45,24 +45,3 @@ Microsoft Planner (gradually being renamed to Microsoft To and Microsoft Tasks i
 * [Use Planner in Microsoft Teams](https://support.microsoft.com/en-us/office/use-planner-in-microsoft-teams-62798a9f-e8f7-4722-a700-27dd28a06ee0)
 * [Microsoft Planner for IT Admins](https://docs.microsoft.com/en-us/office365/planner/planner-for-admins?redirectSourcePath=%252fen-us%252foffice%252f9652e4c7-48e3-4dad-9e71-0c783ec3d0f8) (Technical Documentation)
 
-
-***
-
-## Microsoft Forms: Easy Surveys and Polls
-With Microsoft Forms, you can create surveys, registration forms, and polls. You can invite others to respond using almost any web browser or mobile device, see real-time results as they're submitted, use built-in analytics to evaluate responses, and export results to Excel for additional analysis. Microsoft Forms submissions can also trigger Flows in Power Automate to automate event management processes.
-
-![Screenshot of Microsoft Forms](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.planning.2.forms.jpg)
-
-**Digital Event Use Cases for Microsoft Forms:**
-
-- Attendee Registration
-- Session/Topic Proposal Submission
-- Attendee Feedback
-- Interactive Surveys and Quizzes during Teams Meetings
-
-**Microsoft Forms Resources**
-
-- [Microsoft Forms Help and Learning](https://support.microsoft.com/en-us/forms "Microsoft Forms Help and Learning")
-- [Microsoft Forms Training](https://support.microsoft.com/en-us/office/create-a-new-form-or-quiz-3c39c220-e30e-401d-bb6f-c1861d5aea01 "Microsoft Forms Training")
-- [Power Automate Documentation](https://docs.microsoft.com/en-us/power-automate/?utm_source=flow-sidebar&utm_medium=web "Power Automate Documentation")
-- [Learning Pathway: Get started with Power Automate](https://docs.microsoft.com/en-us/learn/modules/get-started-flows/ "Learning Pathway: Get started with Power Automate")
