@@ -1,9 +1,10 @@
-[Digital Events Overview](https://github.com/NickStillings/digitalevents/) | [Digital Event Planning](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Planning) | [Digital Event Venue](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Venue) | [Speaker Readiness](https://github.com/NickStillings/digitalevents/wiki/Speaker-Readiness) | [Webinars in Teams](https://github.com/NickStillings/digitalevents/wiki/Webinars-in-Teams) | [Town Halls](https://github.com/NickStillings/digitalevents/wiki/Town-Halls) | [M365 Live Events](https://github.com/NickStillings/digitalevents/wiki/M365-Live-Events) | [Digital Event Toolkit](https://github.com/NickStillings/digitalevents/tree/main/Digital%20Toolkit)
+[Event Resources](https://github.com/NickStillings/ImpactfulEvents) | [Event Planning](https://github.com/NickStillings/ImpactfulEvents/wiki/Event-Planning) | [Attendee Engagement](https://github.com/NickStillings/ImpactfulEvents/wiki/Engagement) | [Speaker Readiness](https://github.com/NickStillings/ImpactfulEvents/wiki/Speaker-Readiness) | [Town Halls](https://github.com/NickStillings/ImpactfulEvents/wiki/Town-Halls) | [Webinars in Teams](https://github.com/NickStillings/ImpactfulEvents/wiki/Webinars-in-Teams) | [M365 Live Events](https://github.com/NickStillings/ImpactfulEvents/wiki/M365-Live-Events) | [SharePoint Spaces](https://github.com/NickStillings/ImpactfulEvents/wiki/SharePoint-Spaces)
 ---|---|---|---|---|---|---|---
 
 
 
 ***
+
 
 Employee engagement is a major contributor to workplace satisfaction, loyalty, and productivity in any organization.  From executive broadcasts to radio programs to recurring product training, digital event events in Microsoft 365 keep communities engaged across boundaries in real-time and as conversations evolve. The result is an informed and more connected workforce that feels deeply engaged with their corporate environment and included in company initiatives.
 
