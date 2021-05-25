@@ -1,0 +1,35 @@
+[Digital Events Overview](https://github.com/NickStillings/digitalevents/) | [Digital Event Planning](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Planning) | [Digital Event Venue](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Venue) | [Speaker Readiness](https://github.com/NickStillings/digitalevents/wiki/Speaker-Readiness) | [Webinars in Teams](https://github.com/NickStillings/digitalevents/wiki/Webinars-in-Teams) | [Town Halls](https://github.com/NickStillings/digitalevents/wiki/Town-Halls) | [M365 Live Events](https://github.com/NickStillings/digitalevents/wiki/M365-Live-Events) | [Digital Event Toolkit](https://github.com/NickStillings/digitalevents/tree/main/Digital%20Toolkit)
+---|---|---|---|---|---|---|---
+
+
+
+***
+
+
+## SharePoint Spaces
+SharePoint spaces is a web-based, immersive platform, which lets you create and share, secure and extensible mixed reality experiences. Add a new dimension to your intranet by using 2- and 3D web parts to create your mixed reality vision.
+
+![Screenshot of SharePoint Spaces](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.1.spaces.jpg)
+
+**Digital Events with SharePoint Spaces - Examples**
+- [Virtual Events using Sharepoint Spaces](http://aka.ms/SharePointSpacesVirtualConference) - Blog from Microsoft Life Sciences
+- [Virtual Facilities Tour with SharePoint Spaces](https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/create-a-microsoft-teams-virtual-facilities-tour-with-sharepoint/ba-p/1379742) - Blog and walkthru demo
+
+
+**Overview**
+- Explore SharePoint Spaces
+https://www.exploresharepointspaces.com/
+- Overview Video
+https://youtu.be/KD5ZgYdA8f4
+- Technical Forum (very little details) https://resources.techcommunity.microsoft.com/sharepoint-spaces/
+
+
+**End User Training**
+Start Here: [Getting Started with SharePoint Spaces](https://support.microsoft.com/en-us/office/sharepoint-spaces-7b65edfb-7cc9-42e3-af37-178d79364a5e)
+1. [Create a SharePoint space](https://support.microsoft.com/en-us/office/create-a-sharepoint-space-77e0bb2a-625e-40a9-b38e-1ca84db6cf65)
+2. [View and navigate a SharePoint space](https://support.microsoft.com/en-us/office/view-and-navigate-a-sharepoint-space-18fd62f2-c90f-416d-bbdc-0718c2792d82)
+3. [Add and use web parts in a SharePoint space](https://support.microsoft.com/en-us/office/add-and-use-web-parts-in-a-sharepoint-space-fa73244f-0512-488e-962e-4c3de32bcf2a)
+4. [Remove a web part from a SharePoint space](https://support.microsoft.com/en-us/office/remove-a-web-part-from-a-sharepoint-space-5eb25944-2d94-472b-8fe6-330f3abb0ebd)
+5. [Set up the environment in a SharePoint space](https://support.microsoft.com/en-us/office/set-up-the-environment-in-a-sharepoint-space-184ff223-01b2-4428-aaec-8895a9c4b659)
+6. [Recommendations and best practices](https://support.microsoft.com/en-us/office/sharepoint-spaces-recommendations-and-best-practices-f80459fe-aba3-48f3-a88a-4d5570d9cede)
+7. [Device support for SharePoint spaces](https://support.microsoft.com/en-us/office/device-support-for-sharepoint-spaces-dad2a35b-46cc-42a6-9474-a5c68b094f2e)
