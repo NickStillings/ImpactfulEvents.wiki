@@ -1,6 +1,17 @@
 [Impactful Events](https://github.com/NickStillings/ImpactfulEvents) | [Event Planning](https://github.com/NickStillings/ImpactfulEvents/wiki/Event-Planning) | [Attendee Engagement](https://github.com/NickStillings/ImpactfulEvents/wiki/Attendee-Engagement) | [Speaker Readiness](https://github.com/NickStillings/ImpactfulEvents/wiki/Speaker-Readiness) | [Town Halls](https://github.com/NickStillings/ImpactfulEvents/wiki/Town-Halls) | [Webinars in Teams](https://github.com/NickStillings/ImpactfulEvents/wiki/Webinars-in-Teams) | [M365 Live Events](https://github.com/NickStillings/ImpactfulEvents/wiki/M365-Live-Events) | [SharePoint Spaces](https://github.com/NickStillings/ImpactfulEvents/wiki/SharePoint-Spaces)
 ---|---|---|---|---|---|---|---
 
+## Webinar Wednesdays
+https://aka.ms/webinarwednesday
+
+**Wednesdays 2:00 pm Eastern / 1:00 pm Central /  12:00 pm Mountain / 11:00 am Pacific (All Times US)**
+
+Do you need to host a large interactive meeting, employee all-hands, or webinars? Join Microsoft Customer Success Managers Nick Stillings and Nash Pherson for an interactive demonstration and discussion.  We'll answer questions on the new Microsoft Teams Meetings features coming to Teams this spring. We'll review large meeting capabilities, registration, host controls, content layout, new presenter capabilities, and share resources and next steps. Each week we'll also drill down into a special topic and go a little deeper into public events, employee town halls, and advanced event production. 
+
+* Jun 16 | Special Topic: Employee Townhalls
+* Jun 23 | Special Topic: Advanced Production
+* Jun 30 | Special Topic: Public Events
+
 
 
 ***
