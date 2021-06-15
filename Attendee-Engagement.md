@@ -13,8 +13,8 @@ If you expect everyone to turn on video for a face-to-face conversation, state t
 To avoid random noise and visual distractions, you can disable attendee mics and cameras. Then, when you want someone to speak or be seen, you can let them turn their mic or camera back on.
 
 - [Manage attendee audio and video permissions in Teams meetings](https://support.microsoft.com/en-us/office/manage-attendee-audio-and-video-permissions-in-teams-meetings-f9db15e1-f46f-46da-95c6-34f9f39e671a "Manage Audio and video permissions in Teams Meetings")
+- [Change participant settings for a Teams meeting](https://support.microsoft.com/en-us/office/change-participant-settings-for-a-teams-meeting-53261366-dbd5-45f9-aae9-a70e6354f88e "Change participant settings for a Teams meeting")
 - [Roles in a Teams Meeting](https://support.microsoft.com/en-us/office/roles-in-a-teams-meeting-c16fa7d0-1666-4dde-8686-0a0bfe16e019 "Roles in a Teams Meeting")
-
 
 ------------
 
